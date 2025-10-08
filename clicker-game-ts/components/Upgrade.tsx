@@ -1,7 +1,6 @@
 import React, { FC } from 'react';
 import { Text, TouchableOpacity, StyleSheet } from 'react-native';
 
-// Definindo os tipos para as props do componente
 interface UpgradeProps {
   title: string;
   cost: number;
@@ -24,7 +23,7 @@ const Upgrade: FC<UpgradeProps> = ({ title, cost, onPurchase, disabled }) => {
 
 const styles = StyleSheet.create({
   upgradeButton: {
-    backgroundColor: '#28a745',
+    backgroundColor: '#fada7e',
     padding: 15,
     borderRadius: 8,
     marginVertical: 5,
@@ -32,15 +31,15 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   disabledButton: {
-    backgroundColor: '#6c757d',
+    backgroundColor: '#bae6f3',
   },
   upgradeText: {
-    color: 'white',
+    color: '#5d3c32',
     fontSize: 18,
     fontWeight: 'bold',
   },
   costText: {
-    color: 'white',
+    color: '#5d3c32',
     fontSize: 14,
   },
 });

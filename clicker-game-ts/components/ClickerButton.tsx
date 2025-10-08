@@ -24,9 +24,10 @@ const styles = StyleSheet.create({
     fontSize: 48,
     fontWeight: 'bold',
     marginBottom: 20,
+    color: '#45a7c1',
   },
   button: {
-    backgroundColor: '#007bff',
+    backgroundColor: '#f8c83a',
     paddingVertical: 20,
     paddingHorizontal: 40,
     borderRadius: 10,
